@@ -60,7 +60,7 @@ UX ervaring in kaart brengen
 
 ## Planning
 
-Week 1
+#### Week 1
 
 * Debriefing
 * Uitgebreide planning aankomende 5 weken
@@ -68,7 +68,7 @@ Week 1
 * Use case
 * evt: Doornemen van artikelen over positieve feedback psychologie
 
-Week 2
+#### Week 2
 
 * Sprint 1
 * Beginnen met code schrijven
@@ -77,11 +77,11 @@ Week 2
 
 Nog te bepalen:
 
-Week 3
+#### Week 3
 
-Week 4
+#### Week 4
 
-Week 5
+#### Week 5
 
 Dit is de laatste week van de Meesterproef. Donderdag laten we ons final prototype zien aan de opdrachtgever. Vrijdag is de EXPO, dan kunnen wij ons werk laten zien en wordt het beoordeeld.
 
