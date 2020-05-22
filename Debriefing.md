@@ -33,7 +33,7 @@ Hoe zorgen we ervoor dat de frontend van de (web)app een verbeterde user experie
 ### App
 - Hoe overtuig ik een gebruiker om feedback achter te laten?
 - Op basis van welke persoonseigenschappen kunnen er doelen opgesteld worden?
- -Hoe wordt de gebruiker beloond?
+- Hoe wordt de gebruiker beloond?
 
 
 ### Lunchbox
