@@ -14,7 +14,9 @@ Deze dag had ik 3 gesprekken. Eerst de dagelijkse stand-up om 9:00, deze duurde 
 
 #### Woensdag
 
-Deze dag hadden we zoals elke dag weer een stand-up. Deze duurde nu 15 minuten, dit ging een stuk beter dan de vorige. Hierna had ons team een gesprek ingeplanned met onze coach om even te polsen of wij op deze manier de goede richting op gingen. Verder hadden we vandaag de gehele takenlijst gemaakt wat er de komende 4 weken nog moet gebeuren. Deze hebben we met zoveel mogelijk detail beschreven en een tijd estimate aan toegevoegd. We hebben de taken binnen 10 categorieën onderverdeeld. Elk teamlid is een soort coördinator over 2 groepen. Over de groepen waar ik dan coördinator voor was, hadden we daarover 1 op 1 weer een gesprek met de opdrachtgever. Aan het einde van de dag hadden we weer een afsluitend gesprek met de opdrachtgevers. Na dit gesprek moest ons team alle taken in JIRA (een soort Trello) plaatsen met de daarbij behorende tijd estimates. Verder hebben wij voor de aankomende week (week 2) een sprint opgesteld waarbij we taken onderling hebben verdeeld.
+Deze dag hadden we zoals elke dag weer een stand-up. Deze duurde nu 15 minuten, dit ging een stuk beter dan de vorige. Hierna had ons team een gesprek ingeplanned met onze coach om even te polsen of wij op deze manier de goede richting op gingen. Verder hadden we vandaag de gehele takenlijst gemaakt wat er de komende 4 weken nog moet gebeuren. Deze hebben we met zoveel mogelijk detail beschreven en een tijd estimate aan toegevoegd. We hebben de taken binnen 10 categorieën onderverdeeld. Elk teamlid is een soort coördinator over 2 groepen. 
+
+Over de groepen waar ik dan coördinator voor was, hadden we daarover 1 op 1 weer een gesprek met de opdrachtgever. Aan het einde van de dag hadden we weer een afsluitend gesprek met de opdrachtgevers. Na dit gesprek moest ons team alle taken in JIRA (een soort Trello) plaatsen met de daarbij behorende tijd estimates. Verder hebben wij voor de aankomende week (week 2) een sprint opgesteld waarbij we taken onderling hebben verdeeld.
 
 
 ##### Quote van de opdrachtgever
