@@ -28,18 +28,18 @@ Hoe zorgen we ervoor dat de frontend van de (web)app een verbeterde user experie
 ## Deelvragen
 
 ### Algemeen
-Welke user-needs zijn er?
+- Welke user-needs zijn er?
 
 ### App
-Hoe overtuig ik een gebruiker om feedback achter te laten?
-Op basis van welke persoonseigenschappen kunnen er doelen opgesteld worden?
-Hoe wordt de gebruiker beloond?
+- Hoe overtuig ik een gebruiker om feedback achter te laten?
+- Op basis van welke persoonseigenschappen kunnen er doelen opgesteld worden?
+ -Hoe wordt de gebruiker beloond?
 
 
 ### Lunchbox
-Hoe overtuigen we een bestaand member om een “lunchbox” uit te delen?
-Hoe maken we een gebruiker geïnteresseerd door middel van een “lunchbox”?
-Waaruit bestaat de lunchbox?
+- Hoe overtuigen we een bestaand member om een “lunchbox” uit te delen?
+- Hoe maken we een gebruiker geïnteresseerd door middel van een “lunchbox”?
+- Waaruit bestaat de lunchbox?
 
 ## Soort onderzoek
 
