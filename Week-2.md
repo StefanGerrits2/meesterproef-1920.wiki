@@ -21,5 +21,7 @@ Eigen dev omgeving (node server) op Github opgezet. Verder gaan wireframen hoe j
 #### Design review:
 Samenwerken in een groep van 5, hoe houd je je designs consistent?
 
+Handig om een styleguide aan te houden waarin je de stijl, maar ook componenten in zet die je vervolgens kan gebruiken in de applicatie. Daarnaast zijn linters zoals CSS lint voor de code ook handig. 
+
 
 #### Vrijdag
