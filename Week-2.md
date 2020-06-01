@@ -1,13 +1,13 @@
 ## Week 2
 
 ### Maandag
-Start coden feedback pagina
+Start coden feedback pagina.
 
 ### Dinsdag 
-Feedback pagina af
+Feedback pagina af in design en code.
 
 ### Woensdag 
-Hele dag gesprekken
+Hele dag gesprekken met opdrachtgever, docenten, en coach.
 
 #### Code review:
 Vraag: Kiezen uit sample data of API, wat is handiger?
@@ -16,7 +16,7 @@ Het ligt er aan hoe de API eruit ziet. Daarnaast moest sample data wel overeen k
 
 
 ### Donderdag
-Eigen dev omgeving (node server) op Github opgezet. Verder gaan wireframen hoe je elkaar een compliment gaat geven.
+Eigen dev omgeving (node server) op Github opgezet. Verder ben ik gaan wireframen hoe je elkaar een compliment gaat geven.
 
 #### Design review:
 Samenwerken in een groep van 5, hoe houd je je designs consistent?
@@ -25,3 +25,5 @@ Handig om een styleguide aan te houden waarin je de stijl, maar ook componenten 
 
 
 #### Vrijdag
+
+Vandaag hebben we de hele dag zelfstandig gewerkt. We hebben geen gesprek voor feedback ingeplanned omdat we dit eigenlijk elke dag al hadden omdat we veel gesprekken hadden staan met de opdrachtgever. We hebben afgesproken elkaar weer te zien wanneer we dit zelf willen of wanneer er een feedback moment zal zijn.
