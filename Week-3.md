@@ -25,5 +25,11 @@ Denk ook aan een mogelijk andere vlakverdeling. Je zou de navigatie links kunnen
 
 Zet meerdere complimenten in de lijst om een beter gevoel te krijgen hoe je dit kan oplossen in de UI (pagination, filter, sort etc). Maak ook duidelijk of iets een compliment is, of als er feedback gevraagd wordt.
 
+Nieuwe layout gemaakt voor de website, 3 kolommen van links naar rechts om meer ruimte te kunnen benutten.
+
+### Vrijdag
+
+Uitgebreid feedback gesprek met de opdrachtgever
+
 
 
