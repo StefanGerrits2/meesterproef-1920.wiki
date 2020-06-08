@@ -9,6 +9,11 @@ Feedback pagina af in design en code.
 ### Woensdag 
 Hele dag gesprekken met opdrachtgever, docenten, en coach.
 
+De opdrachtgever overtuigt dat we liever in een eigen omgeving te werk willen gaan, in plaats van hun omgeving. Ook hebben we afgesproken dat we alleen gesprekken hebben als deze nodig zijn. Ook het werken in hun JIRA omgeving, doen we nu zelf via Github Projects.
+
+##### Quote van opdrachtgever
+![image](https://user-images.githubusercontent.com/45566396/84043350-715ff200-a9a6-11ea-8f17-843c99265843.png)
+
 #### Code review:
 Vraag: Kiezen uit sample data of API, wat is handiger?
 
