@@ -29,7 +29,7 @@ Nieuwe layout gemaakt voor de website, 3 kolommen van links naar rechts om meer 
 
 ### Vrijdag
 
-Uitgebreid feedback gesprek met de opdrachtgever. Deze feedback ook al deels verwerkt in de code. Daarnaast ben ik begonnen met de nieuwe layout.
+Uitgebreid feedback gesprek met de opdrachtgever. Deze feedback ook al deels verwerkt in de code. Daarnaast ben ik begonnen met de nieuwe layout (kolommen van links naar rechts) waarop we groen licht hebben gekregen van de opdrachtgever.
 
 
 
