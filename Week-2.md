@@ -14,6 +14,9 @@ De opdrachtgever overtuigt dat we liever in een eigen omgeving te werk willen ga
 ##### Quote van opdrachtgever
 ![image](https://user-images.githubusercontent.com/45566396/84043350-715ff200-a9a6-11ea-8f17-843c99265843.png)
 
+##### Quote van Reinier
+![image](https://user-images.githubusercontent.com/45566396/84043605-cbf94e00-a9a6-11ea-9cdb-514b6386571c.png)
+
 #### Code review:
 Vraag: Kiezen uit sample data of API, wat is handiger?
 
