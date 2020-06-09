@@ -7,7 +7,7 @@ Vandaag heb ik nog wat feedback verwerkt van vorige week vrijdag. Daarnaast heb 
 ### Dinsdag
 Voortgangsgesprek met opdrachtgever. Ook hebben we wat feedback gekregen. Ik kreeg als feedback voor de complimentenpagina dat de bovenste knoppen teveel ruimte opnemen. Ook kan de tekst voor de knoppen weggelaten worden. Daarnaast is het een goed idee om het rode duimpje ergens terug te laten komen op de pagina.
 
-Verder heb ik een aantal pagina's in de nieuwe lay-out gestopt en wat consistentie styling gefixt.
+Verder heb ik bijna alle pagina's in de nieuwe lay-out gestopt en wat consistentie styling gefixt.
 
 ### Woensdag
 
