@@ -9,3 +9,13 @@ Voortgangsgesprek met opdrachtgever. Ook hebben we wat feedback gekregen. Ik kre
 
 Verder heb ik een aantal pagina's in de nieuwe lay-out gestopt en wat consistentie styling gefixt.
 
+### Woensdag
+
+
+
+### Donderdag
+
+
+
+### Vrijdag
+
