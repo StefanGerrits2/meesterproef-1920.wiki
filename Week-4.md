@@ -10,7 +10,11 @@ Voortgangsgesprek met opdrachtgever. Ook hebben we wat feedback gekregen. Ik kre
 Verder heb ik bijna alle pagina's in de nieuwe lay-out gestopt en wat consistentie styling gefixt.
 
 ### Woensdag
+Code review
 
+Mijn vraag: Is een Service worker nuttig bij ons project? Zo ja welke cache strategieën zouden we eventueel toe kunnen passen?
+
+Kan handig zijn als je offline bent en alsnog je bijvoorbeeld complimenten wil lezen. Zet er dan wel bij: Je bent offline, deze informatie kan mogelijk verouderd zijn. Als je veel dynamische content hebt wordt het al lastiger, dan kan je checken of de oude data overeen komt met de nieuwe data. Als data niet vaak veranderd, bijv 1x per week, dan kan dit. Als het vaker veranderd is het lastiger.
 
 
 ### Donderdag
