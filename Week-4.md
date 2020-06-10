@@ -16,6 +16,7 @@ Mijn vraag: Is een Service worker nuttig bij ons project? Zo ja welke cache stra
 
 Kan handig zijn als je offline bent en alsnog je bijvoorbeeld complimenten wil lezen. Zet er dan wel bij: Je bent offline, deze informatie kan mogelijk verouderd zijn. Als je veel dynamische content hebt wordt het al lastiger, dan kan je checken of de oude data overeen komt met de nieuwe data. Als data niet vaak veranderd, bijv 1x per week, dan kan dit. Als het vaker veranderd is het lastiger.
 
+Verder heb ik meerdere pagina's consistent gemaakt en deze responsive gemaakt. Ook heb ik een functionaliteit toegevoegd aan de complimenten pagina dat je de doelen van de aangeklikte persoon ziet, en deze kan selecteren (nu is dit nog statische data).
 
 ### Donderdag
 
