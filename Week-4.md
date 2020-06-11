@@ -28,6 +28,7 @@ Ik heb een pagina herontworpen. Voornamelijk het laten zien van filters in plaat
 
 Deze ruwe schets die ik had gemaakt ben ik vandaag mee begonnen om dit in code te doen. Daarnaast wilde de opdrachtgever dat er morgen alle pagina's in het nieuwe design zitten dus daar ga ik in de middag mee aan de slag.
 
+Verder heb ik de oude header er uit gesloopt, en de nieuwe header vervangen. Ook heb ik wat styling dingetjes gedaan voor de feedback pagina.
 
 ### Vrijdag
 
