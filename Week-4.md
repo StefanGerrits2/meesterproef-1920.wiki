@@ -19,7 +19,14 @@ Kan handig zijn als je offline bent en alsnog je bijvoorbeeld complimenten wil l
 Verder heb ik meerdere pagina's consistent gemaakt en deze responsive gemaakt. Ook heb ik een functionaliteit toegevoegd aan de complimenten pagina dat je de doelen van de aangeklikte persoon ziet, en deze kan selecteren (nu is dit nog statische data).
 
 ### Donderdag
+Design review
 
+Mijn vraag: 
+Feedback op een herontwerp van een pagina
+
+Ik heb een pagina herontworpen. Voornamelijk het laten zien van filters in plaats van deze achter een knop verstoppen was de grootste verandering. Ook besteed ik nu de pagina beter qua ruimte. Daarnaast is me aangeraden om voor een paar opties geen dropdown te gebruiken, maar knoppen zodat je meteen kan klikken en de informatie niet weggelaten wordt. Als er dan meer opties zijn, voeg je een "Meer" knop toe om alle opties te kunnen zien.
+
+Deze ruwe schets die ik had gemaakt ben ik vandaag mee begonnen om dit in code te doen. Daarnaast wilde de opdrachtgever dat er morgen alle pagina's in het nieuwe design zitten dus daar ga ik in de middag mee aan de slag.
 
 
 ### Vrijdag
