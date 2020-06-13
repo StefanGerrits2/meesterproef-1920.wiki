@@ -32,3 +32,4 @@ Verder heb ik de oude header er uit gesloopt, en de nieuwe header vervangen. Ook
 
 ### Vrijdag
 
+Vandaag hadden we weer een uitgebreid feedbackgesprek met de opdrachtgever. Deze duurde 2 uur en een kwartier. We hebben elke pagina in de website besproken en hier feedback op gekregen. Na dit gesprek heb ik een beetje feedback kunnen verwerken. In de middag moest ik naar de tandarts dus heb ik niks meer gedaan.
