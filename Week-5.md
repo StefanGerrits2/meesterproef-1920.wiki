@@ -1,5 +1,5 @@
 ### Maandag
-In de ochtend ben ik verder gaan werken aan de feedback die ik vorige week vrijdag heb ontvangen van de opdrachtgever.
+In de ochtend ben ik verder gaan werken aan de feedback die ik vorige week vrijdag heb ontvangen van de opdrachtgever. In de middag ben ik hier ook verder mee gegaan. Ook had ik nog een gesprek met de opdrachtgever om de voortgang te bespreken en wat ik nog in 2 dagen tijd kan doen. Hier hebben we afspraken over gemaakt zodat wij van elkaar weten wat er verwacht kan worden.
 
 ### Dinsdag
 
