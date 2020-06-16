@@ -3,4 +3,6 @@ In de ochtend ben ik verder gaan werken aan de feedback die ik vorige week vrijd
 
 ### Dinsdag
 
+Vandaag ben ik begonnen met het toevoegen van de footer. Daarnaast heb ik de member gets member (invite) pagina gemaakt.
+
 ### Woensdag
