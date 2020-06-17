@@ -6,3 +6,5 @@ In de ochtend ben ik verder gaan werken aan de feedback die ik vorige week vrijd
 Vandaag ben ik begonnen met het toevoegen van de footer. Daarnaast heb ik de member gets member (invite) pagina gemaakt. Ook heb ik nog wat feedback dingetjes toegepast over de gehele website. Op het einde van de dag hebben we alles gemerged zodat wij woensdag even met onze coach de laatste dingen kunnen bespreken.
 
 ### Woensdag
+
+Vandaag is de laatste dag. Deze hebben we ingeplanned om de laatste dingetjes te doen en de consistentie gelijk te trekken.
