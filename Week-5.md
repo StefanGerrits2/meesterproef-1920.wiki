@@ -7,4 +7,4 @@ Vandaag ben ik begonnen met het toevoegen van de footer. Daarnaast heb ik de mem
 
 ### Woensdag
 
-Vandaag is de laatste dag. Deze hebben we ingeplanned om de laatste dingetjes te doen en de consistentie gelijk te trekken.
+Vandaag is de laatste dag. Deze hebben we ingeplanned om de laatste dingetjes te doen en de consistentie gelijk te trekken. In de ochtend hebben we nog even een gesprekje gehad met onze coach over wat we tot nu toe hadden. Hierover hebben wij wat tips gekregen en de meeste hiervan verwerkt. Ook hebben we een klein beginnetje gemaakt aan onze design rationale.
