@@ -1,2 +1,11 @@
-* test
-  * test
+* [Home](https://github.com/StefanGerrits2/meesterproef-1920/wiki)
+* [Debriefing](https://github.com/StefanGerrits2/meesterproef-1920/wiki/0.0-Debriefing)
+* [Design rationale](https://github.com/StefanGerrits2/meesterproef-1920/wiki/1.0-Design-rationale)
+* [Bijdrage in code](https://github.com/StefanGerrits2/meesterproef-1920/wiki/2.0-Bijdrage-in-code)
+* [Product biografie](https://github.com/StefanGerrits2/meesterproef-1920/wiki/3.0-Product-biografie)
+  * [Week 1](https://github.com/StefanGerrits2/meesterproef-1920/wiki/3.1-Week-1)
+  * [Week 2](https://github.com/StefanGerrits2/meesterproef-1920/wiki/3.2-Week-2)
+  * [Week 3](https://github.com/StefanGerrits2/meesterproef-1920/wiki/3.3-Week-3)
+  * [Week 4](https://github.com/StefanGerrits2/meesterproef-1920/wiki/3.4-Week-4)
+  * [Week 5](https://github.com/StefanGerrits2/meesterproef-1920/wiki/3.5-Week-5)
+* [Reflectie](https://github.com/StefanGerrits2/meesterproef-1920/wiki/4.0-Reflectie)
