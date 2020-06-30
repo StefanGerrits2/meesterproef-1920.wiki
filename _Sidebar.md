@@ -15,4 +15,5 @@
   * [Browser technologies](https://github.com/StefanGerrits2/meesterproef-1920/wiki/5.4-Browser-Technologies)
   * [Real time web](https://github.com/StefanGerrits2/meesterproef-1920/wiki/5.5-Real-time-web)
   * [Web design](https://github.com/StefanGerrits2/meesterproef-1920/wiki/5.6-Web-design)
+*[Eindpresentatie](https://github.com/StefanGerrits2/meesterproef-1920/wiki/Eindpresentatie)
 * [Reflectie](https://github.com/StefanGerrits2/meesterproef-1920/wiki/4.0-Reflectie)
